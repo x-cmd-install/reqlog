@@ -45,12 +45,12 @@ Total: **9,154** lines of code across **65** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-30 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-30 | 1 | 3 | 0 | 0 | 0 | 5 |
-| last180d | 2026-07-02 | 5 | 8 | 0 | 0 | 0 | 12 |
-| 360d | 2026-01-03 | 21 | 57 | 0 | 14 | 0 | 96 |
-| last720d | 2025-01-08 | 21 | 57 | 0 | 14 | 0 | 153 |
+| 30d | 2026-11-30 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-31 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-10-01 | 1 | 3 | 0 | 0 | 0 | 5 |
+| last180d | 2026-07-03 | 5 | 8 | 0 | 0 | 0 | 12 |
+| 360d | 2026-01-04 | 21 | 57 | 0 | 14 | 0 | 96 |
+| last720d | 2025-01-09 | 21 | 57 | 0 | 14 | 0 | 153 |
 
 ## Release assets
 
@@ -68,10 +68,6 @@ Total: **9,154** lines of code across **65** files in the top 5 languages.
 | [reqlog_0.11.0_windows_amd64.zip](https://github.com/SagarMaheshwary/reqlog/releases/download/v0.11.0/reqlog_0.11.0_windows_amd64.zip) | 2.4 MiB | `native/win/x64` |
 | [reqlog_0.11.0_windows_arm64.zip](https://github.com/SagarMaheshwary/reqlog/releases/download/v0.11.0/reqlog_0.11.0_windows_arm64.zip) | 2.1 MiB | `native/win/arm64` |
 
-## Distribution status
-
-Reported by **3** distros on [repology.org](https://repology.org/project/reqlog). **3** are ✅ on the latest upstream release, **0** are ⚠️ on an older version.
-
 ## Improve this data
 
 Install metadata for reqlog lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `reqlog` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -81,4 +77,4 @@ Install metadata for reqlog lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261229.yml` · 2026-12-29T07:42:20Z._
+_Snapshot: `data/card/261230.yml` · 2026-12-30T07:13:13Z._
